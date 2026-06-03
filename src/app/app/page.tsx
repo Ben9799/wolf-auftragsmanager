@@ -77,6 +77,9 @@ export default function Dashboard() {
         <Link href="/app/new">
           <button>+ Új feladat</button>
         </Link>
+        <Link href="/app/anfragen">
+          <button>Anfragen</button>
+        </Link>
         <button onClick={() => window.print()}>Tagesliste drucken / PDF</button>
         <button onClick={logout}>Kilépés</button>
       </div>
